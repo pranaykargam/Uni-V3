@@ -10,27 +10,6 @@ My notes from the shadow audit of [Velodrome Slipstream](https://github.com/Zeal
 | Findings | 8 (7 High, 1 Medium) |
 | **My score** | **3 / 8 found** |
 
-## Contents
-
-- [Summary](#summary)
-- [Findings](#findings)
-- [Key Lessons](#key-lessons)
-
-## Summary
-
-| ID | Title | Category | Layer | Result |
-|---|---|---|---|---|
-| H-01 | Reward double count | Reward accounting | Fork-delta | ✅ Found |
-| H-02 | Wrong-pool deposit | Input validation | Fork-delta | ✅ Found |
-| H-04 | No rollover on second notify | Reward accounting | Fork-delta | ✅ Found |
-| H-03 | Stake write on cleared tick | State lifecycle | Fork-delta | ❌ Missed |
-| H-05 | No ETH refund | Fund loss / periphery | Canonical V3 | ❌ Missed |
-| H-06 | Wrong payment check | Logic / comparison | Canonical V3 | ❌ Missed |
-| H-07 | No contract existence check | EVM low-level call | Canonical V3 | ❌ Missed |
-| M-01 | Zero-liquidity price move | Price manipulation | Canonical V3 | ❌ Missed |
-
----
-
 ## Findings
 
 ### H-01 · Reward double count ✅
