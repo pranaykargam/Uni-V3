@@ -16,6 +16,8 @@ My notes from the shadow audit of [Velodrome Slipstream](https://github.com/Zeal
 
 **Bug:** `_updateRewardsGrowthGlobal` and `_earned` give a non-zero `timeDelta` whenever the epoch changes. Past-epoch rewards get added again on top of the rollover, so claimable rewards end up bigger than the gauge's balance.
 
+`bug is a double payment for the same period of time`.
+
 **Category:** Reward accounting / time math
 
 **Vulnerable pattern**
