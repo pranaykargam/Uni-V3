@@ -108,6 +108,11 @@ if (timestamp >= periodFinish) {
 **Checklist**
 - [ ] Notify twice in one epoch. Is anything lost?
 
+
+```
+For every state-changing function, write one sentence: "After this runs, which invariant must still hold?" Here it is "tokens held ≥ tokens promised." Then try to break it with the second, early or late call.
+```
+
 ### H-03 · Stake write on cleared tick ❌
 
 **Bug:** `decreaseStakedLiquidity()` calls `burn()`, which can clear the ticks. Then `stake()` writes `stakedLiquidityNet` onto those dead ticks, leaving −L on the lower tick and +L on the upper tick. Swaps then read the wrong staked liquidity.
